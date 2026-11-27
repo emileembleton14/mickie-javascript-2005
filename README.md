@@ -1,0 +1,2 @@
+# mickie-javascript-2005
+keeping track of what I learn about ml
